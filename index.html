@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TTTI Savar – Trust Technical Training Institute</title>
+  <meta name="description" content="Trust Technical Training Institute (TTTI), Savar Cantonment, Savar. Bangladesh Army-operated technical training: language, IT, electrical, welding & more. Apply now.">
+  <meta property="og:title" content="TTTI Savar – Trust Technical Training Institute">
+  <meta property="og:description" content="Bangladesh Army-operated technical training in Savar Cantonment.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0B6B3A;
+      --accent:#C9A227;
+      --dark:#0F1A13;
+      --light:#F7F9F8;
+      --muted:#6b7c73;
+      --white:#fff;
+      --shadow:0 10px 25px rgba(0,0,0,.08);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:"Noto Sans Bengali", system-ui, -apple-system, Segoe UI, Roboto, Arial, "Helvetica Neue", sans-serif;
+      color:var(--dark);
+      background:var(--light);
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1140px;margin:0 auto;padding:0 18px}
+    /* Header */
+    header{
+      position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);
+      backdrop-filter: blur(8px); border-bottom:1px solid #e8efe9;
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .brand-mark{
+      width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#084d2a);
+      display:grid;place-items:center;color:var(--white);font-weight:800
+    }
+    .navlinks{display:flex;gap:18px;align-items:center}
+    .navlinks a{padding:8px 10px;border-radius:8px;color:#0f1a13aa}
+    .navlinks a:hover{background:#eaf3ee;color:var(--primary)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--primary);color:var(--white);box-shadow:var(--shadow)}
+    .btn-outline{background:transparent;border:2px solid var(--primary);color:var(--primary)}
+    /* Mobile menu */
+    .menu-btn{display:none;background:transparent;border:0;font-size:22px}
+    @media(max-width:900px){
+      .menu-btn{display:block}
+      .navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#ffffff;border-bottom:1px solid #e8efe9;flex-direction:column;padding:14px}
+      .navlinks.open{display:flex}
+    }
+
+    /* Hero */
+    .hero{
+      position:relative;isolation:isolate;
+      background:linear-gradient(180deg, rgba(11,107,58,.12), rgba(11,107,58,.02)), url('https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color:var(--dark)
+    }
+    .hero::after{
+      content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,.7), rgba(255,255,255,.95));z-index:-1;
+    }
+    .hero-inner{padding:64px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#0b6b3a10;border:1px solid #cfe6d8;color:var(--primary);padding:8px 12px;border-radius:999px;font-weight:700}
+    h1{font-size:40px;line-height:1.2;margin:14px 0 12px}
+    .sub{color:#294136}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .card{
+      background:var(--white);border:1px solid #e8efe9;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px
+    }
+    .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+    .stat .item{background:#f2f7f4;border-radius:12px;padding:12px;text-align:center}
+    @media(max-width:900px){
+      .hero-inner{grid-template-columns:1fr}
+      h1{font-size:32px}
+    }
+
+    /* Sections */
+    section{padding:56px 0}
+    section h2{font-size:28px;margin:0 0 10px}
+    .lead{color:var(--muted);margin:0 0 16px}
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    @media(max-width:900px){.grid-3,.grid-2{grid-template-columns:1fr}}
+    .course{display:flex;flex-direction:column;gap:10px}
+    .course h3{margin:0}
+    .tag{display:inline-block;background:#fff7e0;color:#7a5b00;padding:6px 10px;border-radius:999px;border:1px solid #f3e2a6;font-size:14px}
+
+    /* Timeline */
+    .timeline{display:grid;gap:14px}
+    .step{display:flex;gap:14px;align-items:flex-start}
+    .step .dot{width:26px;height:26px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:700;flex-shrink:0}
+    .why{display:grid;gap:12px}
+    .why .why-item{display:flex;gap:12px;align-items:flex-start;background:#f5faf7;border:1px solid #e0efe6;padding:14px;border-radius:14px}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .gallery img{width:100%;height:170px;object-fit:cover;border-radius:12px}
+    @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+    /* Contact */
+    .contact-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+    @media(max-width:900px){.contact-wrap{grid-template-columns:1fr}}
+    .form input,.form textarea{
+      width:100%;padding:12px 14px;border:1px solid #dfe9e3;border-radius:10px;background:#fff
+    }
+    .form textarea{min-height:120px;resize:vertical}
+    .note{font-size:14px;color:var(--muted)}
+
+    footer{padding:26px 0;border-top:1px solid #e8efe9;color:#5b6c64;background:#ffffff}
+    .footer-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <div>TTTI Savar</div>
+    </div>
+    <button class="menu-btn" aria-label="Toggle menu">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#admission">Admission</a>
+      <a href="#why">Why TTTI</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="https://forms.gle/your-form" target="_blank" class="btn btn-primary">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home" class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="badge">Bangladesh Army Operated</span>
+      <h1>Trust Technical Training Institute (TTTI)</h1>
+      <p class="sub">Savar Cantonment, Savar — দক্ষতা • শৃঙ্খলা • সেবা</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://forms.gle/your-form" target="_blank">🎓 Apply Now</a>
+        <a class="btn btn-outline" href="tel:01XXXXXXXXX">📞 Call: 01XXXXXXXXX</a>
+      </div>
+      <div class="stat">
+        <div class="item"><strong>৬+</strong><br>কোর্স</div>
+        <div class="item"><strong>আধুনিক</strong><br>প্র‍্যাকটিক্যাল ল্যাব</div>
+        <div class="item"><strong>ডিসিপ্লিনড</strong><br>লার্নিং</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>জাপানিজ ভাষা (N5/N4) – ভর্তি চলছে</h3>
+      <p>বেসিক থেকে অ্যাডভান্স, JLPT প্রস্তুতি সহায়তা। সাপ্তাহিক নিয়মিত ক্লাস।</p>
+      <ul>
+        <li>সময়সীমা: ৩–৬ মাস</li>
+        <li>ক্লাস: সপ্তাহে ৩ দিন</li>
+        <li>সিট সীমিত</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://forms.gle/your-form" target="_blank">এখনই আবেদন করুন</a>
+        <a class="btn btn-outline" href="#courses">কোর্স দেখুন</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section id="about">
+  <div class="container">
+    <h2>About TTTI</h2>
+    <p class="lead">Trust Technical Training Institute (TTTI), Savar Cantonment – বাংলাদেশ সেনাবাহিনী কর্তৃক পরিচালিত একটি বিশ্বস্ত প্রশিক্ষণ প্রতিষ্ঠান, যেখানে ভাষা, আইটি ও টেকনিক্যাল ট্রেডের মানসম্মত প্রশিক্ষণ প্রদান করা হয়।</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>আমাদের লক্ষ্য</h3>
+        <p>যুবসমাজকে কর্মমুখী দক্ষতা প্রদান, শৃঙ্খলা ও নৈতিকতার মাধ্যমে ভবিষ্যৎ গড়া।</p>
+      </div>
+      <div class="card">
+        <h3>আমাদের অঙ্গীকার</h3>
+        <p>অভিজ্ঞ ইন্সট্রাক্টর, আধুনিক ল্যাব, আপডেটেড কারিকুলাম এবং সহায়ক পরিবেশ।</p>
+      </div>
+      <div class="card">
+        <h3>বিশ্বাসযোগ্যতা</h3>
+        <p>বাংলাদেশ সেনাবাহিনীর তত্ত্বাবধানে পরিচালিত—নিয়মানুবর্তিতা ও উচ্চ মান বজায় রাখা হয়।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" style="background:#ffffff">
+  <div class="container">
+    <h2>Our Courses</h2>
+    <p class="lead">সময়োপযোগী ট্রেড, হাতে-কলমে প্র্যাকটিক্যাল ট্রেনিং।</p>
+    <div class="grid grid-3">
+      <div class="card course">
+        <span class="tag">Language</span>
+        <h3>জাপানিজ ভাষা (N5/N4)</h3>
+        <p>বেসিক গ্রামার, কথোপকথন, JLPT প্রস্তুতি, কালচারাল বেসিক।</p>
+        <p><strong>সময়:</strong> ৩–৬ মাস | <strong>ক্লাস:</strong> সপ্তাহে ৩ দিন</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+      <div class="card course">
+        <span class="tag">Communication</span>
+        <h3>Spoken English</h3>
+        <p>কমিউনিকেশন, প্রেজেন্টেশন, ইন্টারভিউ স্কিল—প্র্যাকটিক্যাল ফোকাস।</p>
+        <p><strong>সময়:</strong> ৩ মাস | <strong>ক্লাস:</strong> সপ্তাহে ৩ দিন</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+      <div class="card course">
+        <span class="tag">IT</span>
+        <h3>Computer Office Application</h3>
+        <p>Word, Excel, PowerPoint, ইন্টারনেট বেসিক—জব রেডি স্কিল।</p>
+        <p><strong>সময়:</strong> ৩ মাস | <strong>ক্লাস:</strong> সপ্তাহে ৩ দিন</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+      <div class="card course">
+        <span class="tag">Technical</span>
+        <h3>Electrical Wiring (Basic)</h3>
+        <p>বেসিক সেফটি, ওয়্যারিং, টুল হ্যান্ডলিং—ল্যাব প্র্যাকটিক্যাল।</p>
+        <p><strong>সময়:</strong> ৩–৬ মাস</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+      <div class="card course">
+        <span class="tag">Technical</span>
+        <h3>Welding & Fabrication</h3>
+        <p>ইন্ডাস্ট্রি স্ট্যান্ডার্ড টুলস, সেফটি ও প্র্যাকটিক্যাল কাজ।</p>
+        <p><strong>সময়:</strong> ৩–৬ মাস</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+      <div class="card course">
+        <span class="tag">Automotive</span>
+        <h3>Driving & Maintenance</h3>
+        <p>বেসিক ড্রাইভিং, সেফটি, ভেহিকেল মেইনটেন্যান্স।</p>
+        <p><strong>সময়:</strong> ১–৩ মাস</p>
+        <div class="cta">
+          <a class="btn btn-outline" href="https://forms.gle/your-form" target="_blank">Apply</a>
+          <a class="btn btn-primary" href="#contact">Consult</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">নোট: কোর্স, ফি, সময়সূচি আপনার প্রতিষ্ঠানের সিদ্ধান্ত অনুযায়ী আপডেট করুন।</p>
+  </div>
+</section>
+
+<section id="admission">
+  <div class="container">
+    <h2>Admission Process</h2>
+    <p class="lead">সহজ ৪ ধাপে ভর্তি সম্পন্ন করুন।</p>
+    <div class="timeline">
+      <div class="step"><div class="dot">1</div><div><strong>আবেদন</strong><br>অনলাইন ফর্ম পূরণ করুন: <a href="https://forms.gle/your-form" target="_blank">Apply Now</a></div></div>
+      <div class="step"><div class="dot">2</div><div><strong>ডকুমেন্ট</strong><br>জাতীয় পরিচয়পত্র/জন্মসনদ, ছবি, যোগ্যতার কপি জমা দিন।</div></div>
+      <div class="step"><div class="dot">3</div><div><strong>ফি ও রেজিস্ট্রেশন</strong><br>অ্যাডমিশন ফি জমা ও রোল নম্বর ইস্যু।</div></div>
+      <div class="step"><div class="dot">4</div><div><strong>ওরিয়েন্টেশন</strong><br>ক্লাস শিডিউল ও রুলস শেয়ার করা হবে।</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background:#ffffff">
+  <div class="container">
+    <h2>Why Choose TTTI</h2>
+    <div class="why">
+      <div class="why-item"><strong>✔ বাংলাদেশ সেনাবাহিনী কর্তৃক পরিচালিত</strong></div>
+      <div class="why-item"><strong>✔ অভিজ্ঞ ইন্সট্রাক্টর ও আপডেটেড কারিকুলাম</strong></div>
+      <div class="why-item"><strong>✔ আধুনিক ল্যাব ও প্র্যাকটিক্যাল ট্রেনিং</strong></div>
+      <div class="why-item"><strong>✔ ক্যারিয়ার গাইডেন্স ও জব-সাপোর্ট</strong></div>
+      <div class="why-item"><strong>✔ নিরাপদ, ডিসিপ্লিনড লার্নিং এনভায়রনমেন্ট</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2>Gallery</h2>
+    <p class="lead">প্রশিক্ষণ ও ক্যাম্পাসের কিছু ঝলক।</p>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?q=80&w=800&auto=format&fit=crop" alt="Lab">
+      <img src="https://images.unsplash.com/photo-1523246191815-61f8fd7d9431?q=80&w=800&auto=format&fit=crop" alt="Class">
+      <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=800&auto=format&fit=crop" alt="Workshop">
+      <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop" alt="Team">
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#ffffff">
+  <div class="container contact-wrap">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">ঠিকানা: Savar Cantonment, Savar, Dhaka</p>
+      <div class="card" style="margin-bottom:12px">
+        <p><strong>ফোন:</strong> 01XXXXXXXXX</p>
+        <p><strong>ইমেইল:</strong> info@ttti.bd</p>
+        <p><strong>সময়সূচি:</strong> শনি–বৃহস্পতি, সকাল ৯টা–বিকাল ৫টা</p>
+      </div>
+      <div class="card">
+        <form class="form" action="https://formspree.io/f/your-id" method="POST">
+          <div style="display:grid;gap:10px;grid-template-columns:1fr 1fr">
+            <input name="name" placeholder="আপনার নাম" required>
+            <input name="phone" placeholder="মোবাইল নম্বর" required>
+          </div>
+          <div style="margin-top:10px">
+            <input type="email" name="email" placeholder="ইমেইল (ঐচ্ছিক)">
+          </div>
+          <div style="margin-top:10px">
+            <textarea name="message" placeholder="আপনার বার্তা/কোর্সের নাম লিখুন" required></textarea>
+          </div>
+          <div style="margin-top:12px">
+            <button class="btn btn-primary" type="submit">বার্তা পাঠান</button>
+          </div>
+          <p class="note">নোট: উপরের action URL আপনার Formspree ফর্ম আইডি দিয়ে পরিবর্তন করুন।</p>
+        </form>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <iframe title="TTTI Map" src="https://www.google.com/maps?q=Savar+Cantonment,+Savar&output=embed" style="width:100%;height:420px;border:0;border-radius:12px"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-row">
+    <div>© <span id="year"></span> Trust Technical Training Institute (TTTI), Savar Cantonment</div>
+    <div class="note">ডিসক্লেইমার: বাংলাদেশ সেনাবাহিনীর নাম/লোগো ব্যবহার করতে হলে আনুষ্ঠানিক অনুমতি আবশ্যক।</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('navlinks');
+  btn.addEventListener('click', ()=> nav.classList.toggle('open'));
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
